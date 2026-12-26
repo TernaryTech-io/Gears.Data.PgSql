@@ -9,7 +9,7 @@ namespace Gears.Data.PgSql.DataSourceBuilder;
 
 /// <summary>
 /// Generates CREATE/ALTER TABLE and index scripts from a record's Db* attributes, the same
-/// way <c>MsSqlScriptGenerator</c>/<c>SqlLiteScriptGenerator</c> do for their engines, adapted
+/// way <c>MsSqlScriptGenerator</c>/<c>SqliteScriptGenerator</c> do for their engines, adapted
 /// for Postgres: schemas are real here (unlike SQLite) and default to "public", matching
 /// <c>PgSqlDataSourceBuilder.DeleteSchema</c>'s hard-coded schema; the primary key column is
 /// <c>bit(96)</c> to match <c>PgSqlDataSource.ConfigureKey</c>'s <c>KeyBitArrayConverter</c>
@@ -374,7 +374,7 @@ public class PgSqlScriptBuilder
         /// <see cref="DbHasOneAttribute"/>/<see cref="DbHasManyAttribute"/>/
         /// <see cref="DbOwnsOneAttribute"/>/<see cref="DbOwnsManyAttribute"/> - this generator
         /// does not yet emit foreign keys or owned-type table splitting for those, same
-        /// limitation as the MsSql/SqlLite generators.
+        /// limitation as the MsSql/Sqlite generators.
         /// </summary>
         private static PropertyInfo[] GetMappedProperties(Type entityType)
         {

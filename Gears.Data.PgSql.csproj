@@ -29,7 +29,7 @@
     <PackageReference Include="NPgSql.EntityFrameworkCore.PostgreSQL" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Gears.Data.Core\Gears.Data.Core.csproj" />
+    <ProjectReference Include="..\..\Core\Gears.Data.Core.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="gears-teal.ico" />
