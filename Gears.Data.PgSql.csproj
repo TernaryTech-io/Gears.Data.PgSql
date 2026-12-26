@@ -6,7 +6,6 @@
     <Company>Ternary Technology, LLC</Company>
     <ApplicationIcon>gears.ico</ApplicationIcon>
     <PackageIcon>gears.png</PackageIcon>
-    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
@@ -32,6 +31,6 @@
     <ProjectReference Include="..\..\Core\Gears.Data.Core.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="gears-teal.ico" />
+    <None Update="gears.png;LICENSE;README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 </Project>
