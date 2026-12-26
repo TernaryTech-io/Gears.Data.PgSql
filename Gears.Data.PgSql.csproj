@@ -3,6 +3,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <Description>PostgreSQL provider for Gears.Framework, built on Entity Framework Core and Npgsql.</Description>
+    <PackageTags>gears;data;postgresql;npgsql;efcore</PackageTags>
     <Company>Ternary Technology, LLC</Company>
     <ApplicationIcon>gears.ico</ApplicationIcon>
     <PackageIcon>gears.png</PackageIcon>
@@ -16,6 +18,12 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.MSBuild">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
       <PrivateAssets>all</PrivateAssets>
       <!--<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>-->
@@ -28,7 +36,7 @@
     <PackageReference Include="NPgSql.EntityFrameworkCore.PostgreSQL" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\Core\Gears.Data.Core.csproj" />
+    <ProjectReference Include="..\..\Gears.Framework\Gears.Framework.csproj" />
   </ItemGroup>
   <ItemGroup>
     <None Update="gears.png;LICENSE;README.md" Pack="true" PackagePath="\" />
